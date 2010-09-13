@@ -1,1 +1,3 @@
-Welcome to the xsettingd wiki!
+h2. xsettingsd
+
+"Project page at Google Code":http://code.google.com/p/xsettingsd/
