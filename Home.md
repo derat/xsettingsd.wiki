@@ -1,3 +1,3 @@
-[Installation] explains how to install xsettingsd. 
+[Installation](Installation) explains how to install xsettingsd. 
 
-[Settings] describes common settings.
+[Settings](Settings) describes common settings.
