@@ -1,15 +1,10 @@
 ## Getting a precompiled binary
 
-If you don't want to compile xsettingsd yourself, you may be able to use a binary package from [from the project's Downloads page](http://code.google.com/p/xsettingsd/downloads/list).  After downloading the appropriate file for your system, install it by running:
+If you don't want to compile xsettingsd yourself, you may be able to find a precompiled package for your distribution:
 
-```
-sudo dpkg -i [filename]
-```
-
-If there are missing dependencies, you can install them with:
-```
-sudo apt-get install [package1] [package2] ...
-```
+* [Debian](https://packages.debian.org/search?keywords=xsettingsd)
+* [Ubuntu](http://packages.ubuntu.com/search?keywords=xsettingsd&searchon=names)
+* [Fedora](https://admin.fedoraproject.org/pkgdb/package/xsettingsd/)
 
 Then, skip to the **Configuration** section.
 
@@ -27,8 +22,6 @@ On Debian and Ubuntu systems, [git](http://git-scm.com/) can be installed by run
 sudo apt-get update
 sudo apt-get install git-core
 ```
-
-If you don't want to use git to fetch the most recent version of the source, snapshots can be downloaded [from the project's Downloads page](http://code.google.com/p/xsettingsd/downloads/list).
 
 ## Building the program
 
@@ -81,7 +74,7 @@ MyFavoriteColor (33667, 48059, 38036, 32768)  # not really my favorite!
 EscapedQuote "here's how to put a \" in a string!"
 ```
 
-For a list of some common settings, see the [Settings](Settings.md) page.
+For a list of some common settings, see the [Settings](Settings) page.
 ## Running
 
 If you are using a `~/.xsession` file to control which programs are executed when you start an X session, you can add the following near the top of it:
