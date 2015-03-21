@@ -1,6 +1,3 @@
----
-
-
 ## Getting a precompiled binary
 
 If you don't want to compile xsettingsd yourself, you may be able to use a binary package from [from the project's Downloads page](http://code.google.com/p/xsettingsd/downloads/list).  After downloading the appropriate file for your system, install it by running:
