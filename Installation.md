@@ -13,7 +13,7 @@ Then, skip to the **Configuration** section.
 xsettingsd's source code is located [at GitHub](http://github.com/derat/xsettingsd) and can be fetched by running:
 
 ```
-git clone git://github.com/derat/xsettingsd.git·
+git clone git://github.com/derat/xsettingsd.git
 ```
 
 On Debian and Ubuntu systems, [git](http://git-scm.com/) can be installed by running:
