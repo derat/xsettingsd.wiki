@@ -1,4 +1,4 @@
-The following table lists some of things that can be configured in GTK+ applications using XSETTINGS.  The **Details** column lists the corresponding properties in the [GtkSettings class](http://library.gnome.org/devel/gtk/unstable/GtkSettings.html).
+The following table lists some of things that can be configured in GTK+ applications using XSETTINGS.  The **Details** column lists the corresponding properties in the [GtkSettings class](https://developer-old.gnome.org/gtk3/stable/GtkSettings.html).
 
 | **Name** | **Type** | **Description** | **Values** | **Details** |
 |:---------|:---------|:----------------|:-----------|:------------|
