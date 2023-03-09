@@ -1,3 +1,1 @@
-[Installation](Installation) explains how to install xsettingsd. 
-
-[Settings](Settings) describes common settings.
+All documentation has been moved into <https://github.com/derat/xsettingsd#readme>.
